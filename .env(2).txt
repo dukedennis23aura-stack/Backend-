@@ -1,0 +1,4 @@
+PORT=4000
+
+GMAIL_USER=krishibondhunotifications@gmail.com
+GMAIL_PASS=evnxodwpbdgutdde
